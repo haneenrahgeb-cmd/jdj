@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: #fff;
+    padding-bottom: 60px;
+}
+
+header {
+    background-color: #111111;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #c5a059;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #c5a059;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 10px;
+    padding: 5px 10px;
+    font-size: 14px;
+    border-radius: 20px;
+}
+
+nav a.active {
+    background-color: #c5a059;
+    color: #000;
+    font-weight: bold;
+}
+
+main {
+    padding: 15px;
+}
+
+.page {
+    display: none;
+}
+
+.page.active-page {
+    display: block;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 40px 15px;
+    border: 1px solid #c5a059;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background: #111;
+}
+
+.hero h1 {
+    color: #c5a059;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+button {
+    background: transparent;
+    color: #c5a059;
+    border: 1px solid #c5a059;
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+/* Cards layout */
+h2 {
+    color: #c5a059;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.info-box, .text-card {
+    background-color: #111;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-right: 3px solid #c5a059;
+}
+
+.info-box h2, .text-card h3 {
+    color: #c5a059;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.info-box p, .text-card p, .desc p {
+    font-size: 14px;
+    color: #bbb;
+    line-height: 1.5;
+}
+
+.place-card {
+    background-color: #111;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: 1px solid #222;
+}
+
+.place-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.desc {
+    padding: 15px;
+}
+
+.desc h3 {
+    color: #c5a059;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+/* Footer style */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #111;
+    color: #666;
+    font-size: 12px;
+    border-top: 1px solid #222;
+}
